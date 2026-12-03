@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "nama": "Boci Original",
+    "kategori": "makanan",
+    "harga": 20000,
+    "gambar": "img/boci oriw.jpg"
+  },
+  {
+    "id": 2,
+    "nama": "Boci Ceker",
+    "kategori": "makanan",
+    "harga": 23000,
+    "gambar": "img/boci ceker.jpg"
+  },
+  {
+    "id": 3,
+    "nama": "Boci Mozza",
+    "kategori": "makanan",
+    "harga": 25000,
+    "gambar": "img/boci moza.jpg"
+  },
+  {
+    "id": 4,
+    "nama": "Boci Ayam Suwir",
+    "kategori": "makanan",
+    "harga": 22000,
+    "gambar": "img/boci suwir.jpg"
+  },
+  {
+    "id": 5,
+    "nama": "Boci Tulang Rangu",
+    "kategori": "makanan",
+    "harga": 22000,
+    "gambar": "img/boci rangu.jpg"
+  },
+  {
+    "id": 6,
+    "nama": "Boci Kemasan",
+    "kategori": "makanan",
+    "harga": 19000,
+    "gambar": "img/bociku.jpg"
+  }
+]
