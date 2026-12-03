@@ -4,7 +4,7 @@
 **NIM:** 60225075  
 **Kelas:** Pemrograman Web 1 C  
 **Tautan repository:** <https://github.com/Navora127/praktikum_warung_boci.git>  
-**Tautan hasil:** 
+**Tautan hasil:** <https://navora127.github.io/praktikum_warung_boci/>
 
 Website profil UMKM Warung Boci. Galeri menampilkan data produk dari
 `data/produk.json` menggunakan Fetch API. Aplikasi juga memiliki form kontak
